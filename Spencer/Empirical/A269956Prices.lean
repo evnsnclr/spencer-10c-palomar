@@ -1,0 +1,625 @@
+module
+
+public import Spencer.Empirical.A269956Cover
+public import Spencer.Empirical.A269956Price000
+public import Spencer.Empirical.A269956Price001
+public import Spencer.Empirical.A269956Price002
+public import Spencer.Empirical.A269956Price003
+public import Spencer.Empirical.A269956Price004
+public import Spencer.Empirical.A269956Price005
+public import Spencer.Empirical.A269956Price006
+public import Spencer.Empirical.A269956Price007
+public import Spencer.Empirical.A269956Price008
+public import Spencer.Empirical.A269956Price009
+public import Spencer.Empirical.A269956Price010
+public import Spencer.Empirical.A269956Price011
+public import Spencer.Empirical.A269956Price012
+public import Spencer.Empirical.A269956Price013
+public import Spencer.Empirical.A269956Price014
+public import Spencer.Empirical.A269956Price015
+public import Spencer.Empirical.A269956Price016
+public import Spencer.Empirical.A269956Price017
+public import Spencer.Empirical.A269956Price018
+public import Spencer.Empirical.A269956Price019
+public import Spencer.Empirical.A269956Price020
+public import Spencer.Empirical.A269956Price021
+public import Spencer.Empirical.A269956Price022
+public import Spencer.Empirical.A269956Price023
+public import Spencer.Empirical.A269956Price024
+public import Spencer.Empirical.A269956Price025
+public import Spencer.Empirical.A269956Price026
+public import Spencer.Empirical.A269956Price027
+public import Spencer.Empirical.A269956Price028
+public import Spencer.Empirical.A269956Price029
+public import Spencer.Empirical.A269956Price030
+public import Spencer.Empirical.A269956Price031
+public import Spencer.Empirical.A269956Price032
+public import Spencer.Empirical.A269956Price033
+public import Spencer.Empirical.A269956Price034
+public import Spencer.Empirical.A269956Price035
+public import Spencer.Empirical.A269956Price036
+public import Spencer.Empirical.A269956Price037
+public import Spencer.Empirical.A269956Price038
+public import Spencer.Empirical.A269956Price039
+public import Spencer.Empirical.A269956Price040
+public import Spencer.Empirical.A269956Price041
+public import Spencer.Empirical.A269956Price042
+public import Spencer.Empirical.A269956Price043
+public import Spencer.Empirical.A269956Price044
+public import Spencer.Empirical.A269956Price045
+public import Spencer.Empirical.A269956Price046
+public import Spencer.Empirical.A269956Price047
+public import Spencer.Empirical.A269956Price048
+public import Spencer.Empirical.A269956Price049
+public import Spencer.Empirical.A269956Price050
+public import Spencer.Empirical.A269956Price051
+public import Spencer.Empirical.A269956Price052
+public import Spencer.Empirical.A269956Price053
+public import Spencer.Empirical.A269956Price054
+public import Spencer.Empirical.A269956Price055
+public import Spencer.Empirical.A269956Price056
+public import Spencer.Empirical.A269956Price057
+public import Spencer.Empirical.A269956Price058
+public import Spencer.Empirical.A269956Price059
+public import Spencer.Empirical.A269956Price060
+public import Spencer.Empirical.A269956Price061
+public import Spencer.Empirical.A269956Price062
+public import Spencer.Empirical.A269956Price063
+public import Spencer.Empirical.A269956Price064
+public import Spencer.Empirical.A269956Price065
+public import Spencer.Empirical.A269956Price066
+public import Spencer.Empirical.A269956Price067
+public import Spencer.Empirical.A269956Price068
+public import Spencer.Empirical.A269956Price069
+public import Spencer.Empirical.A269956Price070
+public import Spencer.Empirical.A269956Price071
+public import Spencer.Empirical.A269956Price072
+public import Spencer.Empirical.A269956Price073
+public import Spencer.Empirical.A269956Price074
+public import Spencer.Empirical.A269956Price075
+public import Spencer.Empirical.A269956Price076
+public import Spencer.Empirical.A269956Price077
+public import Spencer.Empirical.A269956Price078
+public import Spencer.Empirical.A269956Price079
+public import Spencer.Empirical.A269956Price080
+public import Spencer.Empirical.A269956Price081
+public import Spencer.Empirical.A269956Price082
+public import Spencer.Empirical.A269956Price083
+public import Spencer.Empirical.A269956Price084
+public import Spencer.Empirical.A269956Price085
+public import Spencer.Empirical.A269956Price086
+public import Spencer.Empirical.A269956Price087
+public import Spencer.Empirical.A269956Price088
+public import Spencer.Empirical.A269956Price089
+public import Spencer.Empirical.A269956Price090
+public import Spencer.Empirical.A269956Price091
+public import Spencer.Empirical.A269956Price092
+public import Spencer.Empirical.A269956Price093
+public import Spencer.Empirical.A269956Price094
+public import Spencer.Empirical.A269956Price095
+public import Spencer.Empirical.A269956Price096
+public import Spencer.Empirical.A269956Price097
+public import Spencer.Empirical.A269956Price098
+public import Spencer.Empirical.A269956Price099
+public import Spencer.Empirical.A269956Price100
+public import Spencer.Empirical.A269956Price101
+public import Spencer.Empirical.A269956Price102
+public import Spencer.Empirical.A269956Price103
+public import Spencer.Empirical.A269956Price104
+public import Spencer.Empirical.A269956Price105
+public import Spencer.Empirical.A269956Price106
+public import Spencer.Empirical.A269956Price107
+public import Spencer.Empirical.A269956Price108
+public import Spencer.Empirical.A269956Price109
+public import Spencer.Empirical.A269956Price110
+public import Spencer.Empirical.A269956Price111
+public import Spencer.Empirical.A269956Price112
+public import Spencer.Empirical.A269956Price113
+public import Spencer.Empirical.A269956Price114
+public import Spencer.Empirical.A269956Price115
+public import Spencer.Empirical.A269956Price116
+public import Spencer.Empirical.A269956Price117
+public import Spencer.Empirical.A269956Price118
+public import Spencer.Empirical.A269956Price119
+public import Spencer.Empirical.A269956Price120
+public import Spencer.Empirical.A269956Price121
+public import Spencer.Empirical.A269956Price122
+public import Spencer.Empirical.A269956Price123
+public import Spencer.Empirical.A269956Price124
+public import Spencer.Empirical.A269956Price125
+public import Spencer.Empirical.A269956Price126
+public import Spencer.Empirical.A269956Price127
+public import Spencer.Empirical.A269956Price128
+public import Spencer.Empirical.A269956Price129
+public import Spencer.Empirical.A269956Price130
+public import Spencer.Empirical.A269956Price131
+public import Spencer.Empirical.A269956Price132
+public import Spencer.Empirical.A269956Price133
+public import Spencer.Empirical.A269956Price134
+public import Spencer.Empirical.A269956Price135
+public import Spencer.Empirical.A269956Price136
+public import Spencer.Empirical.A269956Price137
+public import Spencer.Empirical.A269956Price138
+public import Spencer.Empirical.A269956Price139
+public import Spencer.Empirical.A269956Price140
+public import Spencer.Empirical.A269956Price141
+public import Spencer.Empirical.A269956Price142
+public import Spencer.Empirical.A269956Price143
+public import Spencer.Empirical.A269956Price144
+public import Spencer.Empirical.A269956Price145
+public import Spencer.Empirical.A269956Price146
+public import Spencer.Empirical.A269956Price147
+public import Spencer.Empirical.A269956Price148
+public import Spencer.Empirical.A269956Price149
+public import Spencer.Empirical.A269956Price150
+public import Spencer.Empirical.A269956Price151
+public import Spencer.Empirical.A269956Price152
+public import Spencer.Empirical.A269956Price153
+public import Spencer.Empirical.A269956Price154
+public import Spencer.Empirical.A269956Price155
+public import Spencer.Empirical.A269956Price156
+public import Spencer.Empirical.A269956Price157
+public import Spencer.Empirical.A269956Price158
+public import Spencer.Empirical.A269956Price159
+public import Spencer.Empirical.A269956Price160
+public import Spencer.Empirical.A269956Price161
+public import Spencer.Empirical.A269956Price162
+public import Spencer.Empirical.A269956Price163
+public import Spencer.Empirical.A269956Price164
+public import Spencer.Empirical.A269956Price165
+public import Spencer.Empirical.A269956Price166
+public import Spencer.Empirical.A269956Price167
+public import Spencer.Empirical.A269956Price168
+public import Spencer.Empirical.A269956Price169
+public import Spencer.Empirical.A269956Price170
+public import Spencer.Empirical.A269956Price171
+public import Spencer.Empirical.A269956Price172
+public import Spencer.Empirical.A269956Price173
+public import Spencer.Empirical.A269956Price174
+public import Spencer.Empirical.A269956Price175
+public import Spencer.Empirical.A269956Price176
+public import Spencer.Empirical.A269956Price177
+public import Spencer.Empirical.A269956Price178
+public import Spencer.Empirical.A269956Price179
+public import Spencer.Empirical.A269956Price180
+public import Spencer.Empirical.A269956Price181
+public import Spencer.Empirical.A269956Price182
+public import Spencer.Empirical.A269956Price183
+public import Spencer.Empirical.A269956Price184
+public import Spencer.Empirical.A269956Price185
+public import Spencer.Empirical.A269956Price186
+public import Spencer.Empirical.A269956Price187
+public import Spencer.Empirical.A269956Price188
+public import Spencer.Empirical.A269956Price189
+public import Spencer.Empirical.A269956Price190
+public import Spencer.Empirical.A269956Price191
+public import Spencer.Empirical.A269956Price192
+public import Spencer.Empirical.A269956Price193
+public import Spencer.Empirical.A269956Price194
+public import Spencer.Empirical.A269956Price195
+public import Spencer.Empirical.A269956Price196
+public import Spencer.Empirical.A269956Price197
+public import Spencer.Empirical.A269956Price198
+public import Spencer.Empirical.A269956Price199
+public import Spencer.Empirical.A269956Price200
+public import Spencer.Empirical.A269956Price201
+public import Spencer.Empirical.A269956Price202
+public import Spencer.Empirical.A269956Price203
+public import Spencer.Empirical.A269956Price204
+public import Spencer.Empirical.A269956Price205
+public import Spencer.Empirical.A269956Price206
+public import Spencer.Empirical.A269956Price207
+public import Spencer.Empirical.A269956Price208
+public import Spencer.Empirical.A269956Price209
+public import Spencer.Empirical.A269956Price210
+public import Spencer.Empirical.A269956Price211
+public import Spencer.Empirical.A269956Price212
+public import Spencer.Empirical.A269956Price213
+public import Spencer.Empirical.A269956Price214
+public import Spencer.Empirical.A269956Price215
+public import Spencer.Empirical.A269956Price216
+public import Spencer.Empirical.A269956Price217
+public import Spencer.Empirical.A269956Price218
+public import Spencer.Empirical.A269956Price219
+public import Spencer.Empirical.A269956Price220
+public import Spencer.Empirical.A269956Price221
+public import Spencer.Empirical.A269956Price222
+public import Spencer.Empirical.A269956Price223
+public import Spencer.Empirical.A269956Price224
+public import Spencer.Empirical.A269956Price225
+public import Spencer.Empirical.A269956Price226
+public import Spencer.Empirical.A269956Price227
+public import Spencer.Empirical.A269956Price228
+public import Spencer.Empirical.A269956Price229
+public import Spencer.Empirical.A269956Price230
+public import Spencer.Empirical.A269956Price231
+public import Spencer.Empirical.A269956Price232
+public import Spencer.Empirical.A269956Price233
+public import Spencer.Empirical.A269956Price234
+public import Spencer.Empirical.A269956Price235
+public import Spencer.Empirical.A269956Price236
+public import Spencer.Empirical.A269956Price237
+public import Spencer.Empirical.A269956Price238
+public import Spencer.Empirical.A269956Price239
+public import Spencer.Empirical.A269956Price240
+public import Spencer.Empirical.A269956Price241
+public import Spencer.Empirical.A269956Price242
+public import Spencer.Empirical.A269956Price243
+public import Spencer.Empirical.A269956Price244
+public import Spencer.Empirical.A269956Price245
+public import Spencer.Empirical.A269956Price246
+public import Spencer.Empirical.A269956Price247
+public import Spencer.Empirical.A269956Price248
+public import Spencer.Empirical.A269956Price249
+public import Spencer.Empirical.A269956Price250
+public import Spencer.Empirical.A269956Price251
+public import Spencer.Empirical.A269956Price252
+public import Spencer.Empirical.A269956Price253
+public import Spencer.Empirical.A269956Price254
+public import Spencer.Empirical.A269956Price255
+public import Spencer.Empirical.A269956Price256
+public import Spencer.Empirical.A269956Price257
+public import Spencer.Empirical.A269956Price258
+public import Spencer.Empirical.A269956Price259
+public import Spencer.Empirical.A269956Price260
+public import Spencer.Empirical.A269956Price261
+public import Spencer.Empirical.A269956Price262
+public import Spencer.Empirical.A269956Price263
+public import Spencer.Empirical.A269956Price264
+public import Spencer.Empirical.A269956Price265
+public import Spencer.Empirical.A269956Price266
+public import Spencer.Empirical.A269956Price267
+public import Spencer.Empirical.A269956Price268
+public import Spencer.Empirical.A269956Price269
+public import Spencer.Empirical.A269956Price270
+public import Spencer.Empirical.A269956Price271
+public import Spencer.Empirical.A269956Price272
+public import Spencer.Empirical.A269956Price273
+public import Spencer.Empirical.A269956Price274
+public import Spencer.Empirical.A269956Price275
+public import Spencer.Empirical.A269956Price276
+public import Spencer.Empirical.A269956Price277
+public import Spencer.Empirical.A269956Price278
+public import Spencer.Empirical.A269956Price279
+public import Spencer.Empirical.A269956Price280
+public import Spencer.Empirical.A269956Price281
+public import Spencer.Empirical.A269956Price282
+public import Spencer.Empirical.A269956Price283
+public import Spencer.Empirical.A269956Price284
+public import Spencer.Empirical.A269956Price285
+public import Spencer.Empirical.A269956Price286
+public import Spencer.Empirical.A269956Price287
+public import Spencer.Empirical.A269956Price288
+public import Spencer.Empirical.A269956Price289
+public import Spencer.Empirical.A269956Price290
+public import Spencer.Empirical.A269956Price291
+public import Spencer.Empirical.A269956Price292
+public import Spencer.Empirical.A269956Price293
+public import Spencer.Empirical.A269956Price294
+public import Spencer.Empirical.A269956Price295
+public import Spencer.Empirical.A269956Price296
+public import Spencer.Empirical.A269956Price297
+public import Spencer.Empirical.A269956Price298
+public import Spencer.Empirical.A269956Price299
+public import Spencer.Empirical.A269956Price300
+public import Spencer.Empirical.A269956Price301
+public import Spencer.Empirical.A269956Price302
+public import Spencer.Empirical.A269956Price303
+public import Spencer.Empirical.A269956Price304
+
+@[expose] public section
+
+namespace Spencer.Empirical.A269956
+
+set_option maxRecDepth 16384 in
+theorem prices : Wide.Prices lo (59/200) L Lp
+    h hv hz hzz g gv gz gzz j jv jz jzz p pv pz pzz :=
+  CertifiedPrices.prices {
+    p000 := price000
+    p001 := price001
+    p002 := price002
+    p003 := price003
+    p004 := price004
+    p005 := price005
+    p006 := price006
+    p007 := price007
+    p008 := price008
+    p009 := price009
+    p010 := price010
+    p011 := price011
+    p012 := price012
+    p013 := price013
+    p014 := price014
+    p015 := price015
+    p016 := price016
+    p017 := price017
+    p018 := price018
+    p019 := price019
+    p020 := price020
+    p021 := price021
+    p022 := price022
+    p023 := price023
+    p024 := price024
+    p025 := price025
+    p026 := price026
+    p027 := price027
+    p028 := price028
+    p029 := price029
+    p030 := price030
+    p031 := price031
+    p032 := price032
+    p033 := price033
+    p034 := price034
+    p035 := price035
+    p036 := price036
+    p037 := price037
+    p038 := price038
+    p039 := price039
+    p040 := price040
+    p041 := price041
+    p042 := price042
+    p043 := price043
+    p044 := price044
+    p045 := price045
+    p046 := price046
+    p047 := price047
+    p048 := price048
+    p049 := price049
+    p050 := price050
+    p051 := price051
+    p052 := price052
+    p053 := price053
+    p054 := price054
+    p055 := price055
+    p056 := price056
+    p057 := price057
+    p058 := price058
+    p059 := price059
+    p060 := price060
+    p061 := price061
+    p062 := price062
+    p063 := price063
+    p064 := price064
+    p065 := price065
+    p066 := price066
+    p067 := price067
+    p068 := price068
+    p069 := price069
+    p070 := price070
+    p071 := price071
+    p072 := price072
+    p073 := price073
+    p074 := price074
+    p075 := price075
+    p076 := price076
+    p077 := price077
+    p078 := price078
+    p079 := price079
+    p080 := price080
+    p081 := price081
+    p082 := price082
+    p083 := price083
+    p084 := price084
+    p085 := price085
+    p086 := price086
+    p087 := price087
+    p088 := price088
+    p089 := price089
+    p090 := price090
+    p091 := price091
+    p092 := price092
+    p093 := price093
+    p094 := price094
+    p095 := price095
+    p096 := price096
+    p097 := price097
+    p098 := price098
+    p099 := price099
+    p100 := price100
+    p101 := price101
+    p102 := price102
+    p103 := price103
+    p104 := price104
+    p105 := price105
+    p106 := price106
+    p107 := price107
+    p108 := price108
+    p109 := price109
+    p110 := price110
+    p111 := price111
+    p112 := price112
+    p113 := price113
+    p114 := price114
+    p115 := price115
+    p116 := price116
+    p117 := price117
+    p118 := price118
+    p119 := price119
+    p120 := price120
+    p121 := price121
+    p122 := price122
+    p123 := price123
+    p124 := price124
+    p125 := price125
+    p126 := price126
+    p127 := price127
+    p128 := price128
+    p129 := price129
+    p130 := price130
+    p131 := price131
+    p132 := price132
+    p133 := price133
+    p134 := price134
+    p135 := price135
+    p136 := price136
+    p137 := price137
+    p138 := price138
+    p139 := price139
+    p140 := price140
+    p141 := price141
+    p142 := price142
+    p143 := price143
+    p144 := price144
+    p145 := price145
+    p146 := price146
+    p147 := price147
+    p148 := price148
+    p149 := price149
+    p150 := price150
+    p151 := price151
+    p152 := price152
+    p153 := price153
+    p154 := price154
+    p155 := price155
+    p156 := price156
+    p157 := price157
+    p158 := price158
+    p159 := price159
+    p160 := price160
+    p161 := price161
+    p162 := price162
+    p163 := price163
+    p164 := price164
+    p165 := price165
+    p166 := price166
+    p167 := price167
+    p168 := price168
+    p169 := price169
+    p170 := price170
+    p171 := price171
+    p172 := price172
+    p173 := price173
+    p174 := price174
+    p175 := price175
+    p176 := price176
+    p177 := price177
+    p178 := price178
+    p179 := price179
+    p180 := price180
+    p181 := price181
+    p182 := price182
+    p183 := price183
+    p184 := price184
+    p185 := price185
+    p186 := price186
+    p187 := price187
+    p188 := price188
+    p189 := price189
+    p190 := price190
+    p191 := price191
+    p192 := price192
+    p193 := price193
+    p194 := price194
+    p195 := price195
+    p196 := price196
+    p197 := price197
+    p198 := price198
+    p199 := price199
+    p200 := price200
+    p201 := price201
+    p202 := price202
+    p203 := price203
+    p204 := price204
+    p205 := price205
+    p206 := price206
+    p207 := price207
+    p208 := price208
+    p209 := price209
+    p210 := price210
+    p211 := price211
+    p212 := price212
+    p213 := price213
+    p214 := price214
+    p215 := price215
+    p216 := price216
+    p217 := price217
+    p218 := price218
+    p219 := price219
+    p220 := price220
+    p221 := price221
+    p222 := price222
+    p223 := price223
+    p224 := price224
+    p225 := price225
+    p226 := price226
+    p227 := price227
+    p228 := price228
+    p229 := price229
+    p230 := price230
+    p231 := price231
+    p232 := price232
+    p233 := price233
+    p234 := price234
+    p235 := price235
+    p236 := price236
+    p237 := price237
+    p238 := price238
+    p239 := price239
+    p240 := price240
+    p241 := price241
+    p242 := price242
+    p243 := price243
+    p244 := price244
+    p245 := price245
+    p246 := price246
+    p247 := price247
+    p248 := price248
+    p249 := price249
+    p250 := price250
+    p251 := price251
+    p252 := price252
+    p253 := price253
+    p254 := price254
+    p255 := price255
+    p256 := price256
+    p257 := price257
+    p258 := price258
+    p259 := price259
+    p260 := price260
+    p261 := price261
+    p262 := price262
+    p263 := price263
+    p264 := price264
+    p265 := price265
+    p266 := price266
+    p267 := price267
+    p268 := price268
+    p269 := price269
+    p270 := price270
+    p271 := price271
+    p272 := price272
+    p273 := price273
+    p274 := price274
+    p275 := price275
+    p276 := price276
+    p277 := price277
+    p278 := price278
+    p279 := price279
+    p280 := price280
+    p281 := price281
+    p282 := price282
+    p283 := price283
+    p284 := price284
+    p285 := price285
+    p286 := price286
+    p287 := price287
+    p288 := price288
+    p289 := price289
+    p290 := price290
+    p291 := price291
+    p292 := price292
+    p293 := price293
+    p294 := price294
+    p295 := price295
+    p296 := price296
+    p297 := price297
+    p298 := price298
+    p299 := price299
+    p300 := price300
+    p301 := price301
+    p302 := price302
+    p303 := price303
+    p304 := price304
+  }
+
+end Spencer.Empirical.A269956

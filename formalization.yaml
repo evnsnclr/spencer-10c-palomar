@@ -1,0 +1,74 @@
+version: "v0.4"
+project:
+  name: "Upper bound 1349321/500000 for the Spencer discrepancy constant"
+  description: >-
+    For every order n and every real n by n matrix A with entries in [-1,1]
+    there is a sign vector x with every row sum of A x at most
+    (1349321/500000) sqrt(n) in absolute value. So the Spencer discrepancy
+    constant, constant 10c of the optimization constants collection, is at
+    most 2.698642. A variational descent on a moving potential with three
+    empirical row moments is closed by a compact terminal estimate and a
+    tilted vertex rounding. 305 early price panels and 124 terminal scans
+    are decided by exact integer arithmetic in the kernel.
+  authors: ["Evan Sinclair Smith"]
+  responsible_maintainers: ["Evan Sinclair Smith"]
+  license: "Apache-2.0"
+classification:
+  arxiv: ["math.CO", "math.PR"]
+  msc2020: ["11K38", "05D40"]
+sources:
+  - title: "Spencer discrepancy constant (six standard deviations suffice), constant 10c"
+    type: "other"
+    authors: ["Terence Tao and contributors"]
+    id: "https://teorth.github.io/optimizationproblems/constants/10c.html"
+    relationship: "formalizes"
+    note: "The page defines the constant. This project proves an upper bound for it. No priority claim."
+  - title: "Three Standard Deviations Suffice While One Does Not"
+    type: "paper"
+    authors: ["Victor Reis", "Zhao Song"]
+    id: "https://arxiv.org/abs/2609.34471"
+    relationship: "background"
+    note: "Source of the variational strategy."
+  - title: "C_10c at most 2.778 for all n"
+    type: "other"
+    authors: ["Alex Gu"]
+    id: "https://github.com/teorth/optimizationproblems/pull/843"
+    relationship: "background"
+    note: "Coordinate function, descent with a trace lemma and weighted vertex rounding, which this proof modifies."
+  - title: "Spencer discrepancy, R2 proof"
+    type: "other"
+    authors: ["Ali Uyar"]
+    id: "https://github.com/aliuyar1234/verified-math-bounds/blob/85971c2db244a4109f904b40114bf547c58917c4/132-spencer-discrepancy/R2_PROOF.md"
+    relationship: "background"
+    note: "Earlier use of a rank-one coupling of the rows through a varying multiplier."
+related_formalizations:
+  - id: "https://github.com/math-optimization-problems/c10c-spencer-discrepancy-constant/tree/af8d1c489abcba19db9866d7e9a878679e2b49cd/upper-bound-lean"
+    relationship: "independent"
+    note: "G. Du, PALOMAR-2026-12-12-000035, bound 1157/400. The target here is written as the last conjunct of that statement with a smaller constant. No code is shared."
+status:
+  scope: "Only Spencer10c.upper_bound_1349321_div_500000, the square real case. No lower bound and no statement about the exact constant."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+automation:
+  methods:
+    - method: "agent"
+      framework: "OpenAI Codex"
+      tool_setup: "Proof development, certificate search, formalization in Lean 4.33.1 and agent review."
+    - method: "agent"
+      framework: "Anthropic Claude"
+      tool_setup: "Port to Lean 4.35.0 and the module system, packaging, statement check and verification runs."
+  notes: "Evan Sinclair Smith directed the research and chose the problem and sources. The proof and its Lean formalization were produced by AI agents under his direction."
+fidelity:
+  divergences: "No mathematical divergence from the source definition. Matrices are functions on Fin n. Order zero is included and vacuous."
+review:
+  status: "agent-reviewed"
+  notes: "Internal agent review of the proof, exact arithmetic and statement. No external referee and no Palomar acceptance claimed."
+alignment:
+  namespace: "Spencer10c"
+  statements:
+    - source: "optimizationproblems constants/10c.md, Description of constant"
+      lean: "Spencer10c.upper_bound_1349321_div_500000"
+      module: "Solution"
+      status: "adapted"
+      note: "The admissibility of K = 1349321/500000 in the definition of the least constant."
