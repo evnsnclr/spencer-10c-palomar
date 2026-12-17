@@ -45,15 +45,19 @@ export (315,546,710 bytes, SHA-256
 finish inside the queue's limits, so the export was checked in 40 pieces.
 Shard `k` is the full export in which every project theorem outside group `k`
 is rewritten in place as an axiom with the same name, universe parameters and
-type; each shard keeps 267 of the 10,652 project theorems with their proofs.
+type; twelve shards keep 267 and twenty-eight keep 266 of the 10,652 project
+theorems with their proofs, each theorem in exactly one shard.
 A separate script compares each shard with the full export line by line, and a
 closing script requires that every one of the 38,037 theorem records keeps its
 proof in at least one accepted shard, that the full export has no axioms other
 than `propext`, `Classical.choice` and `Quot.sound`, and that
-`Spencer10c.upper_bound_1349321_div_500000` is present. An axiom gives the
-checker strictly less than a theorem of the same type, so acceptance of every
-shard with exact coverage means each proof was checked against an environment
-no stronger than the real one.
+`Spencer10c.upper_bound_1349321_div_500000` is present. What this shows,
+precisely: every declaration of the export is well-typed according to NanoDa in
+an environment no stronger than the real one, by induction on file order.
+NanoDa can unfold a theorem's proof when comparing terms but cannot unfold an
+axiom, so replacing earlier theorems by axioms of the same type only removes
+reductions; it can make a shard fail, never accept more. It is not the
+observation "NanoDa accepts the whole file in one run".
 
 Limits, stated plainly:
 
@@ -68,6 +72,9 @@ Limits, stated plainly:
   here (a truncated prefix list, which left private theorems in every shard)
   made those runs weaker tests than intended; the run reported above was made
   after the fix.
+- The shards ran with NanoDa's `unsafe_permit_all_axioms` option, so that a
+  shard has no axiom beyond the three standard ones and the rewritten theorems
+  rests on the line-by-line verifier alone.
 - It is not a Comparator pass. Peak memory was 186 GB during the build with 24 parallel jobs and 215 GB
 during the replay.
 Palomar's standard runner has 16 CPUs, 32 GiB, a 5.5 hour budget and a one hour
