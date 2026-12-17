@@ -14,6 +14,8 @@ job script, which carries cluster account details, is not included here.
 | Challenge placeholder alone | 17219399 | Reports `sorryAx`, as it must |
 | `leanchecker` replay of every package module | 17235517 | Passed: exit 0, 1,104 of 1,104 modules replayed (1,103 under `Spencer/` plus `Solution`), 41 m 52 s on 24 cores, about 15 CPU hours, peak 215 GB |
 | Bundled Comparator | 17217566 | **No verdict.** It rebuilt and exported the Solution, then con-ron ran 7 h 24 min on about 16 cores until the 8 hour job limit. NanoDa and the Lean replay inside Comparator did not start |
+| NanoDa 0.4.19 on the Solution export, in 40 shards | 17276066, 17277548, 17277549 | All 40 shards accepted ("Checked 50265 declarations with no typechecker errors", 17 to 27 minutes each, about 15 CPU hours in total). Closing coverage check passed over 38,037 theorem records. A shard with one corrupted proof was rejected. **Not a single NanoDa run and not a Comparator pass**; see below |
+| con-ron alone on the Solution export | 17246024, 17245341 | **Failed**: out of memory at 64 GB and at 128 GB |
 
 Job 17217566 used the tree of the first private commit. Job 17219399 used the
 same tree with an inspection mode added to the private job script, and
@@ -31,8 +33,42 @@ axiom list is from job 17219399 on the same sources. The original
 Lean 4.33.1 development, from which these files were converted by script,
 separately passed a whole-project `leanchecker` replay of 1,105 modules.
 
-There is no Comparator acceptance, no second-kernel acceptance and no Palomar
-registration. Peak memory was 186 GB during the build with 24 parallel jobs and 215 GB
+There is no Comparator acceptance and no Palomar registration. Comparator needs
+con-ron, which ran out of memory on this proof at 64 GB and at 128 GB; a
+Comparator pass is not expected for the proof as written.
+
+## The sharded NanoDa run
+
+NanoDa is a kernel independent of Lean's. One run over the whole Solution
+export (315,546,710 bytes, SHA-256
+`5f2b34621c3dcfe9bef5a6cd3efa375107799088c0e870785f54bc590862ae17`) did not
+finish inside the queue's limits, so the export was checked in 40 pieces.
+Shard `k` is the full export in which every project theorem outside group `k`
+is rewritten in place as an axiom with the same name, universe parameters and
+type; each shard keeps 267 of the 10,652 project theorems with their proofs.
+A separate script compares each shard with the full export line by line, and a
+closing script requires that every one of the 38,037 theorem records keeps its
+proof in at least one accepted shard, that the full export has no axioms other
+than `propext`, `Classical.choice` and `Quot.sound`, and that
+`Spencer10c.upper_bound_1349321_div_500000` is present. An axiom gives the
+checker strictly less than a theorem of the same type, so acceptance of every
+shard with exact coverage means each proof was checked against an environment
+no stronger than the real one.
+
+Limits, stated plainly:
+
+- It is a 40-shard run, not one NanoDa run. Its conclusion rests on the
+  argument above and on the three scripts being correct.
+- The generator, the line-by-line verifier and the closing check were written
+  by one author (an AI agent) in one sitting and have had no independent
+  review. They are not in this repository because they carry cluster account
+  details.
+- The method was first tried on a different export that has a single-run
+  NanoDa acceptance. A submission error in that trial and in the first wave
+  here (a truncated prefix list, which left private theorems in every shard)
+  made those runs weaker tests than intended; the run reported above was made
+  after the fix.
+- It is not a Comparator pass. Peak memory was 186 GB during the build with 24 parallel jobs and 215 GB
 during the replay.
 Palomar's standard runner has 16 CPUs, 32 GiB, a 5.5 hour budget and a one hour
 cap for con-ron, so this package is expected to need a larger profile there.
