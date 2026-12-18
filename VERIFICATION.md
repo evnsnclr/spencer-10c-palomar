@@ -64,9 +64,13 @@ Limits, stated plainly:
 - It is a 40-shard run, not one NanoDa run. Its conclusion rests on the
   argument above and on the three scripts being correct.
 - The generator, the line-by-line verifier and the closing check were written
-  by one author (an AI agent) in one sitting and have had no independent
-  review. They are not in this repository because they carry cluster account
-  details.
+  by one AI agent. A second AI agent then reviewed them and found no way for
+  them to accept a wrong proof. The scripts were tightened after that review,
+  the 40 shards were regenerated with identical SHA-256 hashes and the
+  tightened closing check passed (job 17282413), and a shard with a corrupted
+  proof of a heavy lemma was rejected. The tightened scripts have not been
+  reviewed again, and no human has reviewed any of them. They are not in this
+  repository because they carry cluster account details.
 - The method was first tried on a different export that has a single-run
   NanoDa acceptance. A submission error in that trial and in the first wave
   here (a truncated prefix list, which left private theorems in every shard)
@@ -75,7 +79,9 @@ Limits, stated plainly:
 - The shards ran with NanoDa's `unsafe_permit_all_axioms` option, so that a
   shard has no axiom beyond the three standard ones and the rewritten theorems
   rests on the line-by-line verifier alone.
-- It is not a Comparator pass. Peak memory was 186 GB during the build with 24 parallel jobs and 215 GB
+- It is not a Comparator pass.
+
+Peak memory was 186 GB during the build with 24 parallel jobs and 215 GB
 during the replay.
 Palomar's standard runner has 16 CPUs, 32 GiB, a 5.5 hour budget and a one hour
 cap for con-ron, so this package is expected to need a larger profile there.
